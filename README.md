@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Hello+World!;I'm+a;Software+Engineer;&+SAP+Commerce+Cloud+Developer;Welcome+to+my+GitHub+Profile!&center=true)
 
-- 💬 Ask me about **Java, Spring Framework, SAP Commerce Cloud ..**
+- 💬 Ask me about **Java, Spring Framework, SAP Commerce Cloud, Apache Solr ..**
 
 - 📫 How to reach me **sofianeabetiou@gmail.com**
 
